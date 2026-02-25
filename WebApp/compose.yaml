@@ -1,0 +1,11 @@
+﻿services:
+  webapplication:
+    image: webapplication
+    build:
+      context: .
+      dockerfile: Api/Dockerfile
+    ports:
+      - 5198:8080
+    expose:
+      - 5198
+
