@@ -2,5 +2,5 @@ namespace ResultPattern;
 
 public class ErrorResult
 {
-    public readonly string Message;
+    public required string Message { get; init; }
 }
