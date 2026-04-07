@@ -1,3 +1,6 @@
+using Flux;
+using Flux.Result;
+
 namespace ResultPattern.Tests.TestData;
 
 public class Car

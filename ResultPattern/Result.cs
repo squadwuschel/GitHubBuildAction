@@ -1,13 +1,16 @@
-﻿using System.Runtime.InteropServices.JavaScript;
+﻿using ResultPattern;
 
-namespace ResultPattern;
+namespace Flux.Result;
 
 public class Result<T>
 {
     public T? Value { get; }
     public ErrorResult? Error { get; }
     
-    public Result(T? value)
+    public bool IsSuccess => Error == null;
+    public bool IsFailure => Error != null;
+    
+    private Result(T? value)
     {
         Value = value;
     }
@@ -17,8 +20,18 @@ public class Result<T>
         Error = error;
     }
     
+    public static Result<T> Ok(T? value)
+    {
+        return new Result<T>(value);
+    }
+
     public static Result<T> ValidationError(string message)
     {
         return new Result<T>(new ErrorResult() { Message = message });
+    }
+    
+    public static implicit operator Result<T>(T value)
+    {
+        return new Result<T>(value);
     }
 }
