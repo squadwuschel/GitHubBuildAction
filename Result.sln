@@ -9,6 +9,11 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Soultion Items", "Soultion 
 		README.md = README.md
 	EndProjectSection
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".github", ".github", "{E521CC51-4ACB-4AF4-94B2-F29AD3DA0AF2}"
+	ProjectSection(SolutionItems) = preProject
+		.github\nuget-publish.yml = .github\nuget-publish.yml
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -23,5 +28,8 @@ Global
 		{E18171D9-B272-4F53-A574-F042B9187612}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E18171D9-B272-4F53-A574-F042B9187612}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E18171D9-B272-4F53-A574-F042B9187612}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E521CC51-4ACB-4AF4-94B2-F29AD3DA0AF2} = {D537AEA2-11C8-4468-8CE4-F3FCC47A32AD}
 	EndGlobalSection
 EndGlobal

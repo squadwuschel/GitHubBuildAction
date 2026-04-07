@@ -1,6 +1,4 @@
-﻿using ResultPattern;
-
-namespace Flux.Result;
+﻿namespace Flux.Result;
 
 public class Result<T>
 {

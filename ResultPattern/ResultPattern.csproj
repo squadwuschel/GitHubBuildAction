@@ -5,6 +5,15 @@
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
         <RootNamespace>Flux.Result</RootNamespace>
+        <!-- NuGet Metadaten -->
+        <PackageId>Flux.Result</PackageId>
+        <Version>1.0.0</Version>
+        <Authors>DeinName</Authors>
+        <Company>DeineFirma</Company>
+        <Description>Ein elegantes Pattern für Result-Objekte in C#.</Description>
+        <RepositoryUrl>https://github.com/DeinUsername/ResultPattern</RepositoryUrl>
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <PackageTags>result-pattern;functional;csharp</PackageTags>
     </PropertyGroup>
 
 </Project>

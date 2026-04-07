@@ -1,4 +1,4 @@
-namespace ResultPattern;
+namespace Flux.Result;
 
 public class ErrorResult
 {
