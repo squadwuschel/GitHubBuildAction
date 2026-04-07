@@ -9,9 +9,9 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Soultion Items", "Soultion 
 		README.md = README.md
 	EndProjectSection
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".github", ".github", "{E521CC51-4ACB-4AF4-94B2-F29AD3DA0AF2}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "workflows", "workflows", "{E521CC51-4ACB-4AF4-94B2-F29AD3DA0AF2}"
 	ProjectSection(SolutionItems) = preProject
-		.github\nuget-publish.yml = .github\nuget-publish.yml
+		.github\workflows\nuget-publish.yml = .github\workflows\nuget-publish.yml
 	EndProjectSection
 EndProject
 Global
