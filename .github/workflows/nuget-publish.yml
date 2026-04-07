@@ -10,7 +10,8 @@ jobs:
     permissions:
       id-token: write # Erlaubt GitHub, den OIDC Token zu generieren
     runs-on: ubuntu-latest
-
+    environment: release
+    
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
